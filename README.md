@@ -117,4 +117,4 @@ São 27 testes. Eles conferem que todas as consultas executam e que o aging fech
 ```
 
 ---
-Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
